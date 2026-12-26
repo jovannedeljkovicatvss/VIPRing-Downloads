@@ -1,0 +1,17 @@
+# APK se objavljuje kao GitHub Release asset, ne kao Git fajl.
+*.apk
+*.aab
+*.jks
+*.keystore
+google-services.json
+local.properties
+keystore.properties
+key.properties
+.env
+.env.*
+*.log
+.idea/
+.gradle/
+app/
+gradle/
+build/
