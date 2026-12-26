@@ -121,6 +121,10 @@ Vrednost treba da odgovara objavljenom kontrolnom zbiru za isto izdanje.
 
 Probleme i predloge prijavite na [GitHub Issues](https://github.com/jovannedeljkovicatvss/VIPRing-Downloads/issues). Navedite model telefona, verziju Androida, verziju aplikacije i kratak opis problema, bez brojeva telefona ili drugih privatnih podataka.
 
+MIT licenca ovog repozitorijuma odnosi se na javnu
+dokumentaciju, a ne na APK paket ili privatni izvorni
+kod VIP Ring aplikacije.
+
 **Autor:** Jovan Nedeljković
 
 Ovaj repozitorijum namenjen je opisu i distribuciji aplikacije. Izvorni kod aplikacije nije uključen.
